@@ -1,0 +1,208 @@
+{
+  "reference_date": "2026-11-28",
+  "window_days": 7,
+  "disclaimer": "Агрегация публичных опросов. Не рекомендация, не прогноз, не призыв.",
+  "method": "mean of polls published in the last N days; shift = mean(last N days) - mean(previous N days), only if >= 2 polls in both windows",
+  "attribution": "Daten von dawum.de (Open Database License (ODbL)) и открытые публикации институтов, см. url в data/polls.json",
+  "cards": [
+    {
+      "party": "AfD",
+      "days": 7,
+      "n": 3,
+      "min": 26.0,
+      "max": 28.0,
+      "mean": 27.33,
+      "mean_previous": 28.33,
+      "n_previous": 3,
+      "shift_pp": -1.0,
+      "sources": [
+        {
+          "institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)",
+          "date": "2026-11-27",
+          "url": "https://dawum.de/Bundestag/Forschungsgruppe_Wahlen/2026-11-27",
+          "value": 28.0
+        },
+        {
+          "institute": "INSA",
+          "date": "2026-11-24",
+          "url": "https://dawum.de/Bundestag/INSA/",
+          "value": 28.0
+        },
+        {
+          "institute": "Forsa",
+          "date": "2026-11-24",
+          "url": "https://www.wahlrecht.de/umfragen/",
+          "value": 26.0
+        }
+      ]
+    },
+    {
+      "party": "CDU/CSU",
+      "days": 7,
+      "n": 2,
+      "min": 19.5,
+      "max": 21.0,
+      "mean": 20.25,
+      "mean_previous": 19.0,
+      "n_previous": 2,
+      "shift_pp": 1.25,
+      "sources": [
+        {
+          "institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)",
+          "date": "2026-11-27",
+          "url": "https://dawum.de/Bundestag/Forschungsgruppe_Wahlen/2026-11-27",
+          "value": 21.0
+        },
+        {
+          "institute": "INSA",
+          "date": "2026-11-24",
+          "url": "https://dawum.de/Bundestag/INSA/",
+          "value": 19.5
+        }
+      ]
+    },
+    {
+      "party": "SPD",
+      "days": 7,
+      "n": 3,
+      "min": 13.0,
+      "max": 14.0,
+      "mean": 13.67,
+      "mean_previous": 14.33,
+      "n_previous": 3,
+      "shift_pp": -0.67,
+      "sources": [
+        {
+          "institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)",
+          "date": "2026-11-27",
+          "url": "https://dawum.de/Bundestag/Forschungsgruppe_Wahlen/2026-11-27",
+          "value": 14.0
+        },
+        {
+          "institute": "INSA",
+          "date": "2026-11-24",
+          "url": "https://dawum.de/Bundestag/INSA/",
+          "value": 14.0
+        },
+        {
+          "institute": "Forsa",
+          "date": "2026-11-24",
+          "url": "https://www.wahlrecht.de/umfragen/",
+          "value": 13.0
+        }
+      ]
+    },
+    {
+      "party": "Grüne",
+      "days": 7,
+      "n": 3,
+      "min": 14.5,
+      "max": 16.0,
+      "mean": 15.17,
+      "mean_previous": 14.67,
+      "n_previous": 3,
+      "shift_pp": 0.5,
+      "sources": [
+        {
+          "institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)",
+          "date": "2026-11-27",
+          "url": "https://dawum.de/Bundestag/Forschungsgruppe_Wahlen/2026-11-27",
+          "value": 15.0
+        },
+        {
+          "institute": "INSA",
+          "date": "2026-11-24",
+          "url": "https://dawum.de/Bundestag/INSA/",
+          "value": 14.5
+        },
+        {
+          "institute": "Forsa",
+          "date": "2026-11-24",
+          "url": "https://www.wahlrecht.de/umfragen/",
+          "value": 16.0
+        }
+      ]
+    },
+    {
+      "party": "FDP",
+      "days": 7,
+      "n": 3,
+      "min": 3.0,
+      "max": 5.0,
+      "mean": 4.0,
+      "mean_previous": 4.67,
+      "n_previous": 3,
+      "shift_pp": -0.67,
+      "sources": [
+        {
+          "institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)",
+          "date": "2026-11-27",
+          "url": "https://dawum.de/Bundestag/Forschungsgruppe_Wahlen/2026-11-27",
+          "value": 3.0
+        },
+        {
+          "institute": "INSA",
+          "date": "2026-11-24",
+          "url": "https://dawum.de/Bundestag/INSA/",
+          "value": 5.0
+        },
+        {
+          "institute": "Forsa",
+          "date": "2026-11-24",
+          "url": "https://www.wahlrecht.de/umfragen/",
+          "value": 4.0
+        }
+      ]
+    },
+    {
+      "party": "Linke",
+      "days": 7,
+      "n": 3,
+      "min": 9.0,
+      "max": 11.0,
+      "mean": 10.0,
+      "mean_previous": 10.0,
+      "n_previous": 3,
+      "shift_pp": 0.0,
+      "sources": [
+        {
+          "institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)",
+          "date": "2026-11-27",
+          "url": "https://dawum.de/Bundestag/Forschungsgruppe_Wahlen/2026-11-27",
+          "value": 10.0
+        },
+        {
+          "institute": "INSA",
+          "date": "2026-11-24",
+          "url": "https://dawum.de/Bundestag/INSA/",
+          "value": 9.0
+        },
+        {
+          "institute": "Forsa",
+          "date": "2026-11-24",
+          "url": "https://www.wahlrecht.de/umfragen/",
+          "value": 11.0
+        }
+      ]
+    },
+    {
+      "party": "BSW",
+      "days": 7,
+      "n": 1,
+      "min": 4.0,
+      "max": 4.0,
+      "mean": 4.0,
+      "mean_previous": 3.0,
+      "n_previous": 2,
+      "shift_pp": null,
+      "sources": [
+        {
+          "institute": "INSA",
+          "date": "2026-11-24",
+          "url": "https://dawum.de/Bundestag/INSA/",
+          "value": 4.0
+        }
+      ]
+    }
+  ]
+}

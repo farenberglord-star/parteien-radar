@@ -1,0 +1,28 @@
+{
+  "_comment": "Bundestag-Sonntagsfrage. date = дата публикации (date_kind=published) или конец полевого периода (fieldwork_end). Значение null = в источнике не найдено / не публикуется (напр. BSW у YouGov, если ниже 3 %); null не считается нулём. Заполнено вручную 28.11.2026 по открытым страницам, см. url у каждой записи.",
+  "updated": "2026-11-28",
+  "polls": [
+    {"institute": "INSA", "date": "2026-11-24", "date_kind": "published", "url": "https://dawum.de/Bundestag/INSA/",
+     "values": {"AfD": 28.0, "CDU/CSU": 19.5, "SPD": 14.0, "Grüne": 14.5, "FDP": 5.0, "Linke": 9.0, "BSW": 4.0}},
+    {"institute": "INSA", "date": "2026-11-21", "date_kind": "published", "url": "https://dawum.de/Bundestag/INSA/", "derived_from_changes": true,
+     "note": "Значения восстановлены из изменений, которые dawum.de показывает у более новой INSA-публикации; проверить по списку INSA на dawum.de.",
+     "values": {"AfD": 28.0, "CDU/CSU": 19.0, "SPD": 14.0, "Grüne": 14.0, "FDP": 5.0, "Linke": 10.0, "BSW": 3.0}},
+    {"institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)", "date": "2026-11-27", "date_kind": "published", "url": "https://dawum.de/Bundestag/Forschungsgruppe_Wahlen/2026-11-27",
+     "values": {"AfD": 28.0, "CDU/CSU": 21.0, "SPD": 14.0, "Grüne": 15.0, "FDP": 3.0, "Linke": 10.0, "BSW": null}},
+    {"institute": "Forschungsgruppe Wahlen (ZDF-Politbarometer)", "date": "2026-11-12", "date_kind": "fieldwork_end", "url": "https://www.berliner-zeitung.de/article/afd-vergroessert-vorsprung-zur-union-im-zdf-politbarometer-10593935",
+     "note": "Полевой период 10–12.11.2026. FDP и BSW в источнике не найдены; Linke 10 — по сообщению о неизменном значении в следующем опросе.",
+     "values": {"AfD": 28.0, "CDU/CSU": 22.0, "SPD": 13.0, "Grüne": 15.0, "FDP": null, "Linke": 10.0, "BSW": null}},
+    {"institute": "Forsa", "date": "2026-11-24", "date_kind": "published", "url": "https://www.wahlrecht.de/umfragen/",
+     "note": "Значение CDU/CSU не найдено — заполнить вручную с wahlrecht.de/umfragen/forsa.htm.",
+     "values": {"AfD": 26.0, "CDU/CSU": null, "SPD": 13.0, "Grüne": 16.0, "FDP": 4.0, "Linke": 11.0, "BSW": null}},
+    {"institute": "Verian (Emnid)", "date": "2026-11-20", "date_kind": "published", "url": "https://www.wahlrecht.de/umfragen/",
+     "note": "Значение CDU/CSU не найдено — заполнить вручную с wahlrecht.de/umfragen/emnid.htm.",
+     "values": {"AfD": 28.0, "CDU/CSU": null, "SPD": 14.0, "Grüne": 15.0, "FDP": 4.0, "Linke": 10.0, "BSW": 3.0}},
+    {"institute": "YouGov", "date": "2026-11-17", "date_kind": "published", "url": "https://yougov.com/de-de/artikel/55986-yougov-sonntagsfrage-afd-10-prozentpunkte-vor-der-union-vier-von-zehn-haben-keine-klare-vorstellung-davon-wer-ilse-aigner-ist",
+     "note": "BSW ниже 3 % и отдельно не указан. FDP — по таблице wahlrecht.de.",
+     "values": {"AfD": 29.0, "CDU/CSU": 19.0, "SPD": 15.0, "Grüne": 15.0, "FDP": 5.0, "Linke": 10.0, "BSW": null}},
+    {"institute": "Infratest dimap (ARD-DeutschlandTREND)", "date": "2026-11-05", "date_kind": "published", "url": "https://www.infratest-dimap.de/umfragen-analysen/bundesweit/ard-deutschlandtrend/2026/november/",
+     "note": "BSW и FDP — по таблице wahlrecht.de.",
+     "values": {"AfD": 27.0, "CDU/CSU": 20.0, "SPD": 13.0, "Grüne": 16.0, "FDP": 3.0, "Linke": 11.0, "BSW": 3.0}}
+  ]
+}
